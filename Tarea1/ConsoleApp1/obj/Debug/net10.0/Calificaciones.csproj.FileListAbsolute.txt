@@ -1,0 +1,4 @@
+C:\Users\brizi\source\repos\Tarea1\ConsoleApp1\obj\Debug\net10.0\Calificaciones.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brizi\source\repos\Tarea1\ConsoleApp1\obj\Debug\net10.0\Calificaciones.AssemblyInfoInputs.cache
+C:\Users\brizi\source\repos\Tarea1\ConsoleApp1\obj\Debug\net10.0\Calificaciones.AssemblyInfo.cs
+C:\Users\brizi\source\repos\Tarea1\ConsoleApp1\obj\Debug\net10.0\Calificaciones.csproj.CoreCompileInputs.cache

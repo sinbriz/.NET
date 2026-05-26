@@ -1,0 +1,14 @@
+C:\Users\brizi\source\repos\Tarea1\Adivina\bin\Debug\net10.0\Adivina.exe
+C:\Users\brizi\source\repos\Tarea1\Adivina\bin\Debug\net10.0\Adivina.deps.json
+C:\Users\brizi\source\repos\Tarea1\Adivina\bin\Debug\net10.0\Adivina.runtimeconfig.json
+C:\Users\brizi\source\repos\Tarea1\Adivina\bin\Debug\net10.0\Adivina.dll
+C:\Users\brizi\source\repos\Tarea1\Adivina\bin\Debug\net10.0\Adivina.pdb
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\Adivina.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\Adivina.AssemblyInfoInputs.cache
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\Adivina.AssemblyInfo.cs
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\Adivina.csproj.CoreCompileInputs.cache
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\Adivina.dll
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\refint\Adivina.dll
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\Adivina.pdb
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\Adivina.genruntimeconfig.cache
+C:\Users\brizi\source\repos\Tarea1\Adivina\obj\Debug\net10.0\ref\Adivina.dll
